@@ -1,0 +1,44 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="calc.css">
+    <title>Calculator</title>
+</head>
+<body>
+    <div class="container">
+        <!-- <div class="output">
+            <div class="previous- operand"></div>
+            <div class="current operand"></div>
+        </div> -->
+    <div class="calculator-grid">
+        <div class="output">
+        <div class="previous-operand"></div>
+        <div class="current-operand"></div>
+    </div>
+    
+    <button class="AC" onclick="reset()">CE</button>
+    <button class="Del" onclick='del()'>DEL</button>
+    <button onclick="updateTextBox('/')">/</button>
+    <button onclick="updateTextBox(1)">1</button>
+    <button onclick="updateTextBox(2)">2</button>
+    <button onclick="updateTextBox(3)">3</button>
+    <button onclick= "updateTextBox('*')">*</button>
+    <button onclick= "updateTextBox(4)">4</button>
+    <button onclick= "updateTextBox(5)">5</button>
+    <button onclick= "updateTextBox(6)">6</button>
+    <button onclick="updateTextBox('+')">+</button>
+    <button onclick= "updateTextBox(7)">7</button>
+    <button onclick= "updateTextBox(8)">8</button>
+    <button onclick= "updateTextBox(9)">9</button>   
+    <button onclick= "updateTextBox('-')">-</button> 
+    <button onclick= "updateTextBox('.')">.</button>
+    <button onclick= "updateTextBox(0)">0</button>
+    <button class="equal" onclick="result()">=</button>
+    </div>
+    <div>
+
+    <script src="calc.js"></script>
+</body>
+</html>
